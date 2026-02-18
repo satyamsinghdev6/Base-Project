@@ -1,17 +1,42 @@
 # bds
 
-A new Flutter project.
+# 🚀 Flutter Base Project
 
-## Getting Started
+A production-ready Flutter base architecture built with:
 
-This project is a starting point for a Flutter application.
+- ✅ GetX (State Management + Routing + DI)
+- ✅ Modular Feature-Based Structure
+- ✅ Responsive UI (ScreenUtil + Custom Extensions)
+- ✅ Centralized Theme & Color System
+- ✅ Enterprise Validation Framework
+- ✅ Media System (Camera, Gallery, File Picker, Crop, Compress)
+- ✅ Global Feedback System (Snackbar, Dialog, Toast)
+- ✅ Offline Detection
+- ✅ Auto Token Refresh
+- ✅ Retry Failed Requests
+- ✅ Centralized API Wrapper
+- ✅ Premium UI Components
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+lib/
+├── app/
+│ ├── bindings/
+│ ├── routes/
+│ └── themes/
+│
+├── core/
+│ ├── base/
+│ ├── constants/
+│ ├── helpers/
+│ ├── network/
+│ ├── services/
+│ ├── utils/
+│ └── widgets/
+│
+├── modules/
+│ ├── splash/
+│ └── auth/
+│
+└── shared/
